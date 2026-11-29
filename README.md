@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Kaynes_Financial_Dashboard.png" alt="Kaynes Financial Dashboard · Streamlit — project visual" width="720">
+  <img src="docs/readme/project-art.webp" alt="Calculator workbook linking ratio calculations with a company comparison" width="220">
 </p>
 
 <h1 align="center">Kaynes Financial Dashboard · Streamlit</h1>
